@@ -1,0 +1,30 @@
+{
+  "name": "ceptyka",
+  "version": "0.1.1",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "electron .",
+    "dev:service": "node server.mjs",
+    "test": "node --env-file=tests/test.env --test tests/*.test.mjs",
+    "build:locales": "node tools/build-locales.mjs"
+  },
+  "productName": "Ceptyka",
+  "description": "Integrate emulator and other-store games into your Steam library.",
+  "taigaUpdates": "",
+  "taigaUpdatesFallback": [],
+  "taigaDiscord": "",
+  "taigaServer": "",
+  "author": "Ceptyka contributors",
+  "ceptyka": {
+    "artworkServer": "https://taiga-launcher.taigadominio.workers.dev",
+    "upstream": "https://github.com/GabrielTaiga/Taiga-Launcher-for-Steam",
+    "upstreamCommit": "4bcffd142da3c1e3fbc5a3d533c4770e0509c764",
+    "modified": true
+  },
+  "main": "desktop/main.cjs"
+}

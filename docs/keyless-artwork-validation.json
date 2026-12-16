@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-12-16T15:55:12.549Z",
+  "service": "Taiga public artwork proxy",
+  "personalKey": false,
+  "configuredServer": false,
+  "source": "shared",
+  "searchResults": 10,
+  "matchedGame": "Portal 2",
+  "sgdbId": 17830,
+  "slots": {
+    "cover": {
+      "options": 50,
+      "previewStatus": 200,
+      "savedBytes": 667715
+    },
+    "hero": {
+      "options": 50,
+      "previewStatus": 200,
+      "savedBytes": 1218665
+    },
+    "logo": {
+      "options": 50,
+      "previewStatus": 200,
+      "savedBytes": 1708481
+    },
+    "icon": {
+      "options": 32,
+      "previewStatus": 200,
+      "savedBytes": 102284
+    },
+    "wide": {
+      "options": 50,
+      "previewStatus": 200,
+      "savedBytes": 326596
+    }
+  }
+}

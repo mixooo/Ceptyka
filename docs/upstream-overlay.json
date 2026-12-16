@@ -1,0 +1,31 @@
+{
+  "commit": "4bcffd142da3c1e3fbc5a3d533c4770e0509c764",
+  "overlay": {
+    "app.js": "web/app.js",
+    "style.css": "web/style.css",
+    "server.mjs": "server.mjs",
+    "catalog.cjs": "locales/catalog.cjs",
+    "server-messages.json": "locales/server-messages.json",
+    "achievement-manager.mjs": "lib/achievement-manager.mjs",
+    "console-port.mjs": "lib/console-port.mjs",
+    "launch-engine.mjs": "lib/launch-engine.mjs",
+    "legendary.mjs": "lib/legendary.mjs",
+    "port-profiles.mjs": "lib/port-profiles.mjs",
+    "port-trophies.mjs": "lib/port-trophies.mjs",
+    "providers.mjs": "lib/providers.mjs",
+    "retroachievements.mjs": "lib/retroachievements.mjs",
+    "updater.mjs": "lib/updater.mjs",
+    "en.json": "locales/en.json",
+    "pt-BR.json": "locales/pt-BR.json",
+    "es.json": "locales/es.json",
+    "fr.json": "locales/fr.json",
+    "de.json": "locales/de.json",
+    "update-312.test.mjs": "tests/update-312.test.mjs",
+    "update-316.test.mjs": "tests/update-316.test.mjs",
+    "update-317.test.mjs": "tests/update-317.test.mjs",
+    "update-318.test.mjs": "tests/update-318.test.mjs",
+    "update-319.test.mjs": "tests/update-319.test.mjs",
+    "update-320.test.mjs": "tests/update-320.test.mjs",
+    "worker.js": "tools/profile-server/worker.js"
+  }
+}

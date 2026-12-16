@@ -1,0 +1,4 @@
+Ceptyka 0.1.1
+Open Ceptyka.exe from the extracted application folder. Choose your language and Steam account, then review discovered games before adding them.
+Ceptyka is open source. See LICENSE and NOTICE for license and attribution details.
+See README.md and docs/ARCHITECTURE.md in the source distribution.
